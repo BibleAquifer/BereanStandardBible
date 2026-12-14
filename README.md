@@ -4,7 +4,7 @@ This repository (`BereanStandardBible`) contains an Aquifer Bible resource with 
 
 ## License
 
-_Berean Standard Bible_ © None [Berean Standard Bible](https://berean.bible)
+_Berean Standard Bible_ © None [Berean Standard Bible](https://berean.bible/terms.htm)
 
 This resource is licensed under the [Public Domain CC0](https://creativecommons.org/public-domain/cc0/) license.
 

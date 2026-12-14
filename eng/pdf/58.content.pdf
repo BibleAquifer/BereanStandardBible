@@ -8480,11 +8480,11 @@ endobj
   /A <<
     /Type /Action
     /S /URI
-    /URI (https://berean.bible)
+    /URI (https://berean.bible/terms.htm)
   >>
   /F 4
   /StructParent 0
-  /Contents (https://berean.bible)
+  /Contents (https://berean.bible/terms.htm)
 >>
 endobj
 
@@ -9064,8 +9064,8 @@ endobj
 707 0 obj
 <<
   /Creator (Typst 0.14.2)
-  /ModDate (D:20260922093215-07'00)
-  /CreationDate (D:20260922093215-07'00)
+  /ModDate (D:20261214095021-08'00)
+  /CreationDate (D:20261214095021-08'00)
 >>
 endobj
 
@@ -9076,7 +9076,7 @@ endobj
   /Subtype /XML
 >>
 stream
-<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><xmp:CreatorTool>Typst 0.14.2</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>en</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-09-22T09:32:15-07:00</xmp:ModifyDate><xmp:CreateDate>2026-09-22T09:32:15-07:00</xmp:CreateDate><xmpTPg:NPages>11</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>TmJOtWeGUkGo7oaYckShtA==</xmpMM:InstanceID><xmpMM:DocumentID>TmJOtWeGUkGo7oaYckShtA==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
+<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><xmp:CreatorTool>Typst 0.14.2</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>en</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-12-14T09:50:21-08:00</xmp:ModifyDate><xmp:CreateDate>2026-12-14T09:50:21-08:00</xmp:CreateDate><xmpTPg:NPages>11</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>71L4Dr3VMSay68dATG9yBg==</xmpMM:InstanceID><xmpMM:DocumentID>71L4Dr3VMSay68dATG9yBg==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
 endstream
 endobj
 
@@ -9784,39 +9784,39 @@ xref
 0000111946 00000 n
 0000111994 00000 n
 0000112042 00000 n
-0000112291 00000 n
-0000112592 00000 n
-0000112931 00000 n
-0000113466 00000 n
-0000113748 00000 n
-0000120516 00000 n
-0000120798 00000 n
-0000127443 00000 n
-0000127725 00000 n
-0000134197 00000 n
-0000134479 00000 n
-0000141209 00000 n
-0000141491 00000 n
-0000148150 00000 n
-0000148432 00000 n
-0000155075 00000 n
-0000155357 00000 n
-0000162100 00000 n
-0000162383 00000 n
-0000169219 00000 n
-0000169502 00000 n
-0000176259 00000 n
-0000176524 00000 n
-0000179263 00000 n
-0000179390 00000 n
-0000180477 00000 n
+0000112311 00000 n
+0000112612 00000 n
+0000112951 00000 n
+0000113486 00000 n
+0000113768 00000 n
+0000120536 00000 n
+0000120818 00000 n
+0000127463 00000 n
+0000127745 00000 n
+0000134217 00000 n
+0000134499 00000 n
+0000141229 00000 n
+0000141511 00000 n
+0000148170 00000 n
+0000148452 00000 n
+0000155095 00000 n
+0000155377 00000 n
+0000162120 00000 n
+0000162403 00000 n
+0000169239 00000 n
+0000169522 00000 n
+0000176279 00000 n
+0000176544 00000 n
+0000179283 00000 n
+0000179410 00000 n
+0000180497 00000 n
 trailer
 <<
   /Size 710
   /Root 709 0 R
   /Info 707 0 R
-  /ID [(TmJOtWeGUkGo7oaYckShtA==) (TmJOtWeGUkGo7oaYckShtA==)]
+  /ID [(71L4Dr3VMSay68dATG9yBg==) (71L4Dr3VMSay68dATG9yBg==)]
 >>
 startxref
-180715
+180735
 %%EOF
