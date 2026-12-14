@@ -22199,11 +22199,11 @@ endobj
   /A <<
     /Type /Action
     /S /URI
-    /URI (https://berean.bible)
+    /URI (https://berean.bible/terms.htm)
   >>
   /F 4
   /StructParent 0
-  /Contents (https://berean.bible)
+  /Contents (https://berean.bible/terms.htm)
 >>
 endobj
 
@@ -24043,8 +24043,8 @@ endobj
 1880 0 obj
 <<
   /Creator (Typst 0.14.2)
-  /ModDate (D:20260922093211-07'00)
-  /CreationDate (D:20260922093211-07'00)
+  /ModDate (D:20261214095017-08'00)
+  /CreationDate (D:20261214095017-08'00)
 >>
 endobj
 
@@ -24055,7 +24055,7 @@ endobj
   /Subtype /XML
 >>
 stream
-<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><xmp:CreatorTool>Typst 0.14.2</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>en</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-09-22T09:32:11-07:00</xmp:ModifyDate><xmp:CreateDate>2026-09-22T09:32:11-07:00</xmp:CreateDate><xmpTPg:NPages>33</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>1O8xkeIp7stRfoGsecQ2Hw==</xmpMM:InstanceID><xmpMM:DocumentID>1O8xkeIp7stRfoGsecQ2Hw==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
+<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><xmp:CreatorTool>Typst 0.14.2</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>en</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-12-14T09:50:17-08:00</xmp:ModifyDate><xmp:CreateDate>2026-12-14T09:50:17-08:00</xmp:CreateDate><xmpTPg:NPages>33</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>ZzHJNwXJFbNAj4GTTJRKjg==</xmpMM:InstanceID><xmpMM:DocumentID>ZzHJNwXJFbNAj4GTTJRKjg==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
 endstream
 endobj
 
@@ -25892,83 +25892,83 @@ xref
 0000292113 00000 n
 0000292159 00000 n
 0000292206 00000 n
-0000292456 00000 n
-0000292758 00000 n
-0000293105 00000 n
-0000293641 00000 n
-0000293928 00000 n
-0000300862 00000 n
-0000301149 00000 n
-0000307996 00000 n
-0000308283 00000 n
-0000314956 00000 n
-0000315243 00000 n
-0000321780 00000 n
-0000322067 00000 n
-0000328834 00000 n
-0000329121 00000 n
-0000336156 00000 n
-0000336443 00000 n
-0000343301 00000 n
-0000343589 00000 n
-0000350217 00000 n
-0000350505 00000 n
-0000357111 00000 n
-0000357399 00000 n
-0000364042 00000 n
-0000364330 00000 n
-0000371192 00000 n
-0000371480 00000 n
-0000378421 00000 n
-0000378709 00000 n
-0000385528 00000 n
-0000385816 00000 n
-0000392840 00000 n
-0000393128 00000 n
-0000399996 00000 n
-0000400284 00000 n
-0000406940 00000 n
-0000407228 00000 n
-0000414053 00000 n
-0000414341 00000 n
-0000420963 00000 n
-0000421251 00000 n
-0000428209 00000 n
-0000428478 00000 n
-0000435181 00000 n
-0000435469 00000 n
-0000442559 00000 n
-0000442847 00000 n
-0000449774 00000 n
-0000450062 00000 n
-0000456733 00000 n
-0000457021 00000 n
-0000463743 00000 n
-0000464031 00000 n
-0000470823 00000 n
-0000471111 00000 n
-0000478018 00000 n
-0000478306 00000 n
-0000485089 00000 n
-0000485377 00000 n
-0000492198 00000 n
-0000492467 00000 n
-0000499263 00000 n
-0000499551 00000 n
-0000506223 00000 n
-0000506511 00000 n
-0000513193 00000 n
-0000513462 00000 n
-0000515373 00000 n
-0000515501 00000 n
-0000516589 00000 n
+0000292476 00000 n
+0000292778 00000 n
+0000293125 00000 n
+0000293661 00000 n
+0000293948 00000 n
+0000300882 00000 n
+0000301169 00000 n
+0000308016 00000 n
+0000308303 00000 n
+0000314976 00000 n
+0000315263 00000 n
+0000321800 00000 n
+0000322087 00000 n
+0000328854 00000 n
+0000329141 00000 n
+0000336176 00000 n
+0000336463 00000 n
+0000343321 00000 n
+0000343609 00000 n
+0000350237 00000 n
+0000350525 00000 n
+0000357131 00000 n
+0000357419 00000 n
+0000364062 00000 n
+0000364350 00000 n
+0000371212 00000 n
+0000371500 00000 n
+0000378441 00000 n
+0000378729 00000 n
+0000385548 00000 n
+0000385836 00000 n
+0000392860 00000 n
+0000393148 00000 n
+0000400016 00000 n
+0000400304 00000 n
+0000406960 00000 n
+0000407248 00000 n
+0000414073 00000 n
+0000414361 00000 n
+0000420983 00000 n
+0000421271 00000 n
+0000428229 00000 n
+0000428498 00000 n
+0000435201 00000 n
+0000435489 00000 n
+0000442579 00000 n
+0000442867 00000 n
+0000449794 00000 n
+0000450082 00000 n
+0000456753 00000 n
+0000457041 00000 n
+0000463763 00000 n
+0000464051 00000 n
+0000470843 00000 n
+0000471131 00000 n
+0000478038 00000 n
+0000478326 00000 n
+0000485109 00000 n
+0000485397 00000 n
+0000492218 00000 n
+0000492487 00000 n
+0000499283 00000 n
+0000499571 00000 n
+0000506243 00000 n
+0000506531 00000 n
+0000513213 00000 n
+0000513482 00000 n
+0000515393 00000 n
+0000515521 00000 n
+0000516609 00000 n
 trailer
 <<
   /Size 1883
   /Root 1882 0 R
   /Info 1880 0 R
-  /ID [(1O8xkeIp7stRfoGsecQ2Hw==) (1O8xkeIp7stRfoGsecQ2Hw==)]
+  /ID [(ZzHJNwXJFbNAj4GTTJRKjg==) (ZzHJNwXJFbNAj4GTTJRKjg==)]
 >>
 startxref
-516829
+516849
 %%EOF
